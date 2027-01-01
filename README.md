@@ -13,4 +13,4 @@ Year 1 Computer Science student at NTU Singapore. I like building small tools th
 ## Tools
 Python · C · Git · Linux · GCP · Telegram / Google Calendar / Notion APIs · ChromaDB · Groq
 
-📫 [LinkedIn](https://www.linkedin.com/in/brendon-chow-304417360/)
+📫 [LinkedIn](https://www.linkedin.com/in/brendonchow/)
